@@ -270,56 +270,5 @@ tfoot td {
   font-weight: 700;
 }
 
-/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
-.card {
-  position: relative;
-  flex-basis: 100%;
-}
 
-.banner {
-  width: 100%;
-  height: auto;
-  max-width: 1200px;
-  object-fit: cover;
-}
 
-.header-inner {
-  flex-wrap: wrap;
-}
-
-.main-nav {
-  width: 100%;
-}
-
-.main-nav ul {
-  flex-wrap: wrap;
-}
-
-.search-form {
-  width: 100%;
-  flex-wrap: wrap;
-}
-
-@media (min-width: 768px) {
-  .header-inner {
-    flex-wrap: nowrap;
-  }
-
-  .main-nav {
-    width: auto;
-  }
-
-  .search-form {
-    width: auto;
-  }
-
-  .card {
-    flex-basis: calc((100% - 2rem) / 3);
-  }
-}
-
-@media (min-width: 1024px) {
-  .card {
-    flex-basis: calc((100% - 4rem) / 5);
-  }
-}
